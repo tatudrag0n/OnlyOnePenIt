@@ -2,8 +2,9 @@
   // Cloudflare Workers (static assets) 用の設定。
   // リポジトリ直下の index.html をそのまま配信する。
   "name": "onlyonepenit",
+  "preview_urls": false,
   "compatibility_date": "2025-09-01",
-  "workers_dev": true,
+  "workers_dev": false,
   "assets": {
     "directory": "."
   },
